@@ -1,4 +1,12 @@
 @import "tailwindcss";
+@theme {
+  --breakpoint-3xl: 145rem; /* for skills section  */
+  --breakpoint-4xl: 160rem; /* for skills section  */
+  --breakpoint-5xl: 170rem; /* for skills section  */
+  --breakpoint-6xl: 190rem; /* for skills section  */
+  --breakpoint-7xl: 250rem; /* for skills section  */
+}
+
 
 /* --------------------------------  OpenSource section styles  -----------------------------*/
 .ht-root {

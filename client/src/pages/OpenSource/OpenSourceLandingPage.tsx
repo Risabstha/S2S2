@@ -112,14 +112,14 @@ export default function OpenSourceLandingPage() {
           {/* Cards Container */}
           <div className="flex flex-col md:flex-row   gap-6 lg:gap-6 xl:gap-12 w-full  justify-center items-center md:items-stretch">
             {/* BUS System Card */}
-            {/* <Card
+            <Card
               title="BUS System"
               description="The bus system provides the core infrastructure required for satellite operation."
               items={[
-                "Daughter Board",
-                "Antenna Board",
-                "Backplane Board",
-                "Structure",
+                "CUBUS and COM - Block Diagram",
+                // "Antenna Board",
+                // "Backplane Board",
+                // "Structure",
               ]}
               buttonText="Access BUS System"
               onButtonClick={() => handleNavigation("bus/amateur")}
@@ -143,7 +143,7 @@ export default function OpenSourceLandingPage() {
                   <path d="M20 17H4" />
                 </svg>
               }
-            /> */}
+            />
 
             {/* S2S Mission Card */}
              <Card

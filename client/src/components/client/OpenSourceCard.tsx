@@ -108,7 +108,7 @@ function OpenSourceCard({ item }: CardProps) {
         hover:-translate-y-1
         shadow-sm
         lg:max-h-[34rem] md:max-h-[34rem] max-h-[34rem]
-        lg:max-w-[36rem] md:max-w-[28rem] max-w-[23.8rem] mx-auto   
+        xl:max-w-[30.9rem] lg:max-w-[36rem] md:max-w-[28rem] max-w-[23.8rem] mx-auto   
       `}
     >
       {/* ── Image ── */}
@@ -125,7 +125,7 @@ function OpenSourceCard({ item }: CardProps) {
 
       {/* ── Body ── */}
       <div className="px-5 pt-3.5 pb-5 flex flex-col justify-self-center">
-        <h2 className="font-['Syne'] text-[20px] md:text-3xl font-bold tracking-tight mb-1.5 text-[#C18374]">
+        <h2 className="font-['Syne'] text-[18px] md:text-[25px] font-bold tracking-tight mb-1.5 text-[#C18374]">
           {item.title}
         </h2>
         <p className="text-md  leading-relaxed text-black/60 mb-4 line-clamp-3">

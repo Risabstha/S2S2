@@ -12,6 +12,7 @@ import AmateurRadio from "../pages/AmateurRadio";
 // import News from "../pages/Home/News";
 import OpenSourceLandingPage from "../pages/OpenSource/OpenSourceLandingPage";
 import MissionSystem from "../pages/OpenSource/MissionSystem";
+import BusSystem from "../pages/OpenSource/BusSystem";
 
 
 
@@ -106,14 +107,14 @@ const AppRouter = () => {
             </RouteWrapper>
           ),
         },
-        // {
-        //   path: "/opensource/mission",
-        //   element: (
-        //     <RouteWrapper>
-        //       <S2S2Mission />
-        //     </RouteWrapper>
-        //   ),
-        // },
+        {
+          path: "/opensource/bus/amateur",
+          element: (
+            <RouteWrapper>
+              <BusSystem />
+            </RouteWrapper>
+          ),
+        },
         {
           path: "/opensource",
           element: (

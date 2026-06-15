@@ -14,7 +14,6 @@ export interface OpenSourceResource {
   href?: string;
 }
 
-
 // ─── breakpoint helper ────────────────────────────────────────────────────────
 const isDesktop = () =>
   typeof window !== "undefined" &&
@@ -36,6 +35,7 @@ export default function MissionSystem() {
   // On mobile/tablet the CSS snap scroll takes over (no JS needed).
   useLayoutEffect(() => {
     if (!isDesktop()) return; // skip on touch viewports
+    if (missionSystemITEMS.length <= 3) return;
 
     const trigger = triggerRef.current;
     const track = trackRef.current;
@@ -50,7 +50,7 @@ export default function MissionSystem() {
         //? Creates an animation that moves track from its current state to the values specified.
         x: () => -getDistance(), //? Recalculate the value whenever ScrollTrigger refreshes.
         // power4 - stronger, power2.out : starts fast ends slow , power2.in : starts slow ends fast, power2.inout : starts slow, speeds up, then slows down again.
-        ease: "power4.inout", //? which starts fast and slows down.
+        ease: "power4.inOut", //? which starts slow and slows down.
         scrollTrigger: {
           //? This connects the animation to page scrolling.
           trigger, //? This element determines when the ScrollTrigger starts and ends.
@@ -60,7 +60,7 @@ export default function MissionSystem() {
             // }
             return "center center "; // desktop
           }, //! "<position on trigger> <position on viewport>"  When the top of the trigger element reaches 80% down the viewport, start the animation.
-          end: () => `+=${getDistance()}`, //? This determines how far the user must scroll.
+          end: () => `+=${getDistance()*2}`, //? This determines how far the user must scroll. and *2.5 is added to make the scroll longer and smoother.
           scrub: 1, //? Animation takes roughly 1 second to catch up to scroll position.
           pin: true, //? Pins the trigger element: Section stays fixed while animation happens.
           anticipatePin: 1, //? Helps avoid visual jumps when pinning begins.
@@ -113,7 +113,6 @@ export default function MissionSystem() {
     setActiveIndex(Math.min(idx, missionSystemITEMS.length - 1));
   };
 
-
   return (
     <div className="w-full text-black/80 bg-[--bg]">
       <link
@@ -139,13 +138,13 @@ export default function MissionSystem() {
       </section>
 
       {/* ══════════════════════════════════════════════════════════════════════
-          MOBILE / TABLET  (< lg)
+          MOBILE / TABLET  (< xl)
           Native horizontal snap scroll — no JS, works perfectly on touch.
-          Hidden on desktop via `lg:hidden`.
+          Hidden on desktop via `xl:hidden`.
       ══════════════════════════════════════════════════════════════════════ */}
-      <div className="lg:hidden px-4 sm:px-6 mb-30">
+      <div className="xl:hidden px-4 sm:px-6 mb-30">
         {/* hint */}
-        <p className="text-[10px] uppercase tracking-widest text-black/30 mb-3 font-['Syne'] flex items-center gap-1.5 ">
+        <p className="text-[12px] uppercase tracking-widest text-black/30 mb-3 font-['Syne'] flex items-center gap-1.5 ">
           <svg
             width="12"
             height="12"
@@ -202,35 +201,29 @@ export default function MissionSystem() {
       </div>
 
       {/* ══════════════════════════════════════════════════════════════════════
-          DESKTOP  (≥ lg)
+          DESKTOP  (≥ xl)
           GSAP pin + horizontal translate — same as before.
-          Hidden on mobile via `hidden lg:block`.
+          Hidden on mobile via `hidden xl:block`.
       ══════════════════════════════════════════════════════════════════════ */}
       <div
         ref={triggerRef}
-        className="
-          hidden lg:block max-w-400 mx-auto mb-30
-          relative w-full overflow-hidden
-          max-h-[35rem] h-[100svh]
-        "
+        className="hidden  xl:block max-w-400 justify-center mx-auto mb-30 relative w-fulloverflow-visible max-h-[35rem] h-[100svh] overflow-hidden"
       >
         <div
           ref={trackRef}
-          className="
-            absolute top-0 left-0 h-full 
-            flex items-center
-            will-change-transform
-            px-12
-          "
+          className={`   absolute top-0 left-0 h-full  
+                     flex items-center gap-6         
+                     will-change-transform 
+                     px-10 
+                     ${missionSystemITEMS.length <= 3 ? "w-full justify-center" : "w-max"}
+                     `}
         >
           {missionSystemITEMS.map((item, i) => (
             <div
               key={item.id}
-              className=
-                {`w-[34.1%]
-                shrink-0 flex items-center justify-center
-               ${item.id==="1"? 'pl-0 pr-4': 'px-4'}`}
-
+              className={` 
+                shrink-0 flex items-center justify-center 
+              `}
             >
               <OpenSourceCard item={item} index={i} />
             </div>

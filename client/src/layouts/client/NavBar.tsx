@@ -26,15 +26,15 @@ const NAV_ITEMS: NavItem[] = [
     href: "/opensource",
     sub: [
       {
+        label: "Bus System",
+        desc: "Satellite bus architecture and hardware specs.",
+        href: "/opensource/bus/amateur",
+      },
+       {
         label: "S2S-2 Missions",
         desc: "Satellite mission architecture and hardware specs.",
         href: "/opensource/mission/amateur",
       },
-      // {
-      //   label: "Bus System",
-      //   desc: "Satellite bus architecture and hardware specs.",
-      //   href: "/opensource/mission",
-      // },
     ],
   },
   { label: "Amateur Radio", sub: [], href: "/amateur" },
