@@ -24,11 +24,11 @@ const Quicklinks: quicklink[] = [
     name: "Home",
     url: "/",
   },
-  // {
-  //   id: 2,
-  //   name: "Contact Us",
-  //   url: "/",
-  // },
+  {
+    id: 2,
+    name: "Antarikchya Pratisthan Nepal",
+    url: "https://antarikchya.org.np/",
+  },
   {
     id: 3,
     name: "S2S",

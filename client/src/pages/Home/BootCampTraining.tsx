@@ -18,6 +18,26 @@ import surkhetImg6 from "../../assets/client/surkhet training/poster/6.webp";
 import surkhetImg7 from "../../assets/client/surkhet training/poster/7.webp";
 import surkhetImg8 from "../../assets/client/surkhet training/poster/8.webp";
 
+import pokharaImg1 from "../../assets/client/pokhara training/1.avif";
+import pokharaImg2 from "../../assets/client/pokhara training/2.avif";
+import pokharaImg3 from "../../assets/client/pokhara training/3.avif";
+import pokharaImg4 from "../../assets/client/pokhara training/4.avif";
+import pokharaImg5 from "../../assets/client/pokhara training/5.avif";
+import pokharaImg6 from "../../assets/client/pokhara training/6.avif";
+import pokharaImg7 from "../../assets/client/pokhara training/7.avif";
+import pokharaImg8 from "../../assets/client/pokhara training/8.avif";
+
+const POKHARA_IMAGES = [
+  pokharaImg1,
+  pokharaImg2,
+  pokharaImg3,
+  pokharaImg4,
+  pokharaImg5,
+  pokharaImg6,
+  pokharaImg7,
+  pokharaImg8,
+];
+
 const BARDIBAS_IMAGES = [
   bardibasImg1,
   bardibasImg2,
@@ -68,17 +88,22 @@ const getRotatingWindow = (
 const CARD_DATA: CardData[] = [
   {
     num: "01",
+    title: "Pokhara Training",
+    desc: "Introduced high school students in Pokhara to the fundamentals of electronics through hands-on training, building technical skills, teamwork, and emergency communication readiness.",
+    images: POKHARA_IMAGES,
+  },
+  {
+    num: "02",
     title: "Bardibas Training",
     desc: "Empowering the Next Generation into the world of amateur radio, transforming from tech enthusiasts into critical community lifelines..",
     images: BARDIBAS_IMAGES,
   },
   {
-    num: "02",
+    num: "03",
     title: "Surkhet Training",
     desc: "Bridging the Digital Divide by conducted specialized Amateur Radio bootcamps for high school students.",
     images: SURKHET_IMAGES,
   },
-
 ];
 
 export default function BootCampTraining() {
@@ -229,7 +254,9 @@ export default function BootCampTraining() {
       <div className="w-full max-w-[100rem] bg-[#ebe9e3] flex flex-col">
         {/* Header row with nav arrows */}
         <div className={`flex items-center justify-between  px-6  mb-15`}>
-          <h1 className="text-[clamp(2rem,4vw,3.2rem)] leading-[1.1] text-[#C18374] playfairDisplayDiv">Bootcamp Training</h1>
+          <h1 className="text-[clamp(2rem,4vw,3.2rem)] leading-[1.1] text-[#C18374] playfairDisplayDiv">
+            Bootcamp Training
+          </h1>
         </div>
 
         {/*  arrow left and right */}
@@ -287,7 +314,15 @@ export default function BootCampTraining() {
               aria-label="Previous training"
               className="w-10 h-10 rounded-full border border-black/20 flex items-center justify-center hover:bg-black/[0.06] transition-colors"
             >
-              <svg viewBox="0 0 16 16" fill="none" className="w-4 h-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                viewBox="0 0 16 16"
+                fill="none"
+                className="w-4 h-4"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d="M10 3L5 8l5 5" />
               </svg>
             </button>
@@ -312,7 +347,15 @@ export default function BootCampTraining() {
               aria-label="Next training"
               className="w-10 h-10 rounded-full border border-black/20 flex items-center justify-center hover:bg-black/[0.06] transition-colors"
             >
-              <svg viewBox="0 0 16 16" fill="none" className="w-4 h-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                viewBox="0 0 16 16"
+                fill="none"
+                className="w-4 h-4"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d="M6 3l5 5-5 5" />
               </svg>
             </button>

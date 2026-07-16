@@ -1,8 +1,14 @@
 import { useRef, useState } from "react";
 import kriti from "../../assets/client/Team/kriti.webp";
 import subrat from "../../assets/client/Team/Subrat.webp";
+import debaki from "../../assets/client/Team/debaki.avif";
+import senish from "../../assets/client/Team/senis.avif";
+import sujan from "../../assets/client/Team/sujan.avif";
+import arnav from "../../assets/client/Team/arnav.avif";
+import pragati from "../../assets/client/Team/pragati.avif";
+
 import TeamCard, { type TeamMember } from "../../components/client/TeamCard";
-import male from "../../assets/client/Team/male.webp"
+// import male from "../../assets/client/Team/male.webp"
 
 const TEAM_MEMBERS: TeamMember[] = [
   {
@@ -10,25 +16,53 @@ const TEAM_MEMBERS: TeamMember[] = [
     img: kriti,
     name: "Kriti Dahal",
     role: "Project Manager",
-    bio: "Leads the Slippers2Sat-2 mission planning, cross-team coordination, and launch readiness activities.",
+    bio: "Leads the Slippers2Sat-2 mission planning, cross-team coordination, project scheduling, and launch readiness activities.",
   },
-  
-    {
-    id: "5",
+  {
+    id: "2",
     name: "Arnav Shrestha",
     role: "Satellite Research Fellow",
-    img: male,
-    bio: "Connects mission activities with student learning modules and school-based satellite workshops.",
+    img: arnav,
+    bio: "Leads the Camera (CAM) subsystem, overseeing payload development, onboard imaging, and mission data acquisition.",
+  },
+  {
+    id: "3",
+    img: subrat,
+    name: "Subrat Kumar Karna",
+    role: "Satellite Research Fellow",
+    bio: "Leads the Onboard Computer (OBC) subsystem, developing reliable flight software, command execution, and onboard data handling.",
+  },
+  {
+    id: 4,
+    img: sujan,
+    name: "Sujan Sapkota",
+    role: "Satellite Research Fellow",
+    bio: "Leads the design and validation of CubeSat structure, ensuring structural integrity for successful mission operations",
+  },
+  {
+    id: "5",
+    name: "Debaki Shrestha",
+    role: "Satellite Research Fellow",
+    img: debaki,
+    bio: "Develops attitude determination and control systems for stable satellite orientation and reliable mission operations",
+  },
+  {
+    id: "6",
+    img: senish,
+    name: "Senish Khadka",
+    role: "Satellite Research Fellow",
+    bio: "Leads the Electrical Power system (EPS), BUS hardware design and firmware integration for Earthquake Precursor Detection Mission (EPDM)",
   },
   {
     id: "7",
-    img: subrat,
-    name: "Subrat Karna",
+    img: pragati,
+    name: "Pragati Basnet",
     role: "Satellite Research Fellow",
-    bio: "Builds onboard software and integrates hardware interfaces for robust CubeSat operations.",
+    bio: "Develops communication systems that enable the satellite to exchange data with Earth and relay messages to extend radio connectivity across long distances",
   },
-
 ];
+
+
 
 const Team = () => {
   const [activeIndex, setActiveIndex] = useState(0);
@@ -36,7 +70,7 @@ const Team = () => {
   const [isTransitioning, setIsTransitioning] = useState(true);
   const isDraggingRef = useRef(false);
   const startXRef = useRef(0);
-  const dragOffsetRef = useRef(0);   // source-of-truth for snap decision
+  const dragOffsetRef = useRef(0); // source-of-truth for snap decision
   const total = TEAM_MEMBERS.length;
 
   const prev = () => setActiveIndex((i) => (i - 1 + total) % total);
@@ -77,14 +111,14 @@ const Team = () => {
   };
 
   return (
-    <section className="w-full bg-[#ebe9e3] pt-30 md:pt-50 md:pb-30 pb-20 px-6 sm:px-8 lg:px-12 ">
+    <section className="w-full bg-[#ebe9e3] pt-30 md:pt-50 px-6 sm:px-8 lg:px-12 ">
       <div className="w-full max-w-[100rem] mx-auto">
         <div className="mb-8 sm:mb-10">
           <p className="text-[12px] uppercase tracking-[0.14em] text-black/45 mb-3">
             Meet the
           </p>
           <h1 className="text-[clamp(2rem,4vw,3.2rem)] text-[#C18374] leading-[1.1] text-[#1a1a18] playfairDisplayDiv">
-            Team Members
+            Senior Team Members
           </h1>
         </div>
 
@@ -92,7 +126,7 @@ const Team = () => {
         <div className="md:hidden">
           <div
             className="overflow-hidden cursor-grabactive:cursor-grabbing select-none -mx-2"
-            style={{ touchAction: 'pan-y' }}
+            style={{ touchAction: "pan-y" }}
             onPointerDown={onPointerDown}
             onPointerMove={onPointerMove}
             onPointerUp={onPointerUp}
@@ -102,7 +136,9 @@ const Team = () => {
               className="flex "
               style={{
                 transform: `translateX(calc(-${activeIndex * 100}% + ${dragOffset}px))`,
-                transition: isTransitioning ? "transform 0.5s cubic-bezier(0.22,1,0.36,1)" : "none",
+                transition: isTransitioning
+                  ? "transform 0.5s cubic-bezier(0.22,1,0.36,1)"
+                  : "none",
               }}
             >
               {TEAM_MEMBERS.map((member) => (
@@ -121,7 +157,15 @@ const Team = () => {
               aria-label="Previous member"
               className="w-10 h-10 rounded-full border border-black/20 flex items-center justify-center hover:bg-black/[0.06] transition-colors"
             >
-              <svg viewBox="0 0 16 16" fill="none" className="w-4 h-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                viewBox="0 0 16 16"
+                fill="none"
+                className="w-4 h-4"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d="M10 3L5 8l5 5" />
               </svg>
             </button>
@@ -148,7 +192,15 @@ const Team = () => {
               aria-label="Next member"
               className="w-10 h-10 rounded-full border border-black/20 flex items-center justify-center hover:bg-black/[0.06] transition-colors"
             >
-              <svg viewBox="0 0 16 16" fill="none" className="w-4 h-4" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                viewBox="0 0 16 16"
+                fill="none"
+                className="w-4 h-4"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d="M6 3l5 5-5 5" />
               </svg>
             </button>
@@ -173,4 +225,3 @@ const Team = () => {
 };
 
 export default Team;
-
