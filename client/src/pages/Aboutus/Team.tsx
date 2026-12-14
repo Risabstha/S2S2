@@ -44,7 +44,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     name: "Debaki Shrestha",
     role: "Satellite Research Fellow",
     img: debaki,
-    bio: "Develops attitude determination and control systems for stable satellite orientation and reliable mission operations",
+    bio: "Leads the Structure and Attitude Determination and Control System (ADCS) subsystems, ensuring structural integrity, stable satellite orientation, and reliable mission operations.",
   },
   {
     id: "6",
@@ -58,7 +58,7 @@ const TEAM_MEMBERS: TeamMember[] = [
     img: pragati,
     name: "Pragati Basnet",
     role: "Satellite Research Fellow",
-    bio: "Develops communication systems that enable the satellite to exchange data with Earth and relay messages to extend radio connectivity across long distances",
+    bio: "Leads the Communication subsystem and the satellite's digipeater mission, enabling satellite data exchange with earth ground stations and working to expand radio communication reach. ",
   },
 ];
 

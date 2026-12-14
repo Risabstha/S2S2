@@ -9,6 +9,7 @@ import sanju from "../../assets/client/juniorTeam/sanju.avif"
 import shristi from "../../assets/client/juniorTeam/Shristi.avif"
 import strip from "../../assets/client/juniorTeam/strip.avif"
 import pranisha from "../../assets/client/juniorTeam/pranisha.avif"
+import satyam from "../../assets/client/juniorTeam/satyam.avif"
 
 import TeamCard, { type TeamMember } from "../../components/client/TeamCard";
 // import male from "../../assets/client/Team/male.webp"
@@ -52,8 +53,8 @@ const JUNIOR_TEAM_MEMBERS: TeamMember[] = [
   },
   {
     id: "6",
-    img: rabi,
-    name: "Rabi Ryan Dhakal",
+    img: satyam,
+    name: "Satyam Subedi",
     // role: "Satellite Research Fellow",
     // bio: "Leads the Electrical Power System (EPS) and Electrical Power Distribution Module (EPDM), ensuring efficient power generation, storage, and distribution throughout the satellite.",
   },
@@ -84,6 +85,13 @@ const JUNIOR_TEAM_MEMBERS: TeamMember[] = [
     name: "Pranisha Aryal",
     // role: "Satellite Research Fellow",
     // bio: "Leads the Communications (COM) and Digipeater subsystem, developing reliable telemetry, command links, and amateur radio communication capabilities.",
+  },
+  {
+    id: "11",
+    img: rabi,
+    name: "Rabi Ryan Dhakal",
+    role: "Assistant",
+    // bio: "Leads the Electrical Power System (EPS) and Electrical Power Distribution Module (EPDM), ensuring efficient power generation, storage, and distribution throughout the satellite.",
   },
 ];
 
