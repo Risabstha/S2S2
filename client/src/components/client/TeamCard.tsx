@@ -13,7 +13,7 @@ interface TeamCardProps {
 
 export default function TeamCard({ member }: TeamCardProps) {
   return (
-    <article className="relative bg-[#dedad3] min-h-[400px]  p-8 text-black overflow-hidden rounded-t-sm rounded-bl-sm rounded-br-[56px] shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
+    <article className="relative bg-[#dedad3]  min-h-[400px]  p-8 text-black overflow-hidden rounded-t-sm rounded-bl-sm rounded-br-[56px] shadow-[0_2px_12px_rgba(0,0,0,0.06)]">
       <div className="pointer-events-none absolute -left-12 -top-28 h-[300px] w-[300px]  rounded-full border border-[#b6801b]/20" />
       <div className="pointer-events-none absolute -right-24 top-24 h-[260px] w-[260px] rounded-full border border-[#b6801b]/10" />
 

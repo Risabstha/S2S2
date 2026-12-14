@@ -6,8 +6,8 @@ export default function Home() {
       {/* Video Background */}
       <video
         className="absolute top-0 left-0 w-full h-full object-cover z-0 opacity-80 "
-        src="https://main.antarikchya.org.np/images/s2s2/s2s2.mp4"
-        poster="https://main.antarikchya.org.np/images/s2s2/s2s2.avif"
+        src="https://apn.antarikchya.org.np/images/s2s2/s2s2.mp4"
+        poster="https://apn.antarikchya.org.np/images/s2s2/s2s2.avif"
         autoPlay
         loop
         muted

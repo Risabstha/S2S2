@@ -23,22 +23,22 @@ const Card: React.FC<CardProps> = ({
   onButtonClick,
 }) => {
   return (
-    <div className="flex flex-col justify-between w-full max-w-[420px] bg-[#f1f1ee] rounded-lg shadow-sm border border-slate-100/80 overflow-hidden min-h-[460px]">
+    <div className="flex flex-col justify-between w-full max-w-[420px] bg-[#dedad3] rounded-lg shadow-sm  overflow-hidden min-h-[460px]">
       {/* Card Content */}
       <div className="p-8 pb-4">
         <div className="flex items-center gap-6 mb-4">
           {/* Icon */}
           <div className="mb-3 text-purple-600 ">{icon}</div>
           {/* Title */}
-          <h2 className="text-2xl font-bold text-slate-800 mb-3 ">{title}</h2>
+          <h2 className="text-2xl font-bold text-black/85 mb-3 ">{title}</h2>
         </div>
         {/* Description */}
-        <p className="text-md text-slate-500 leading-relaxed mb-6">
+        <p className="text-md text-black/80 leading-relaxed mb-6">
           {description}
         </p>
 
         {/* List Title */}
-        <p className="text-md text-slate-400  tracking-wider mb-4">
+        <p className="text-md text-black/85  tracking-wider mb-4">
           It includes:
         </p>
 
@@ -47,7 +47,7 @@ const Card: React.FC<CardProps> = ({
           {items.map((item, index) => (
             <li
               key={index}
-              className="flex items-center gap-3 text-sm font-medium text-slate-700"
+              className="flex items-center gap-3 text-sm font-medium text-black/80"
             >
               {/* Custom Checkmark Icon */}
               <span className="flex items-center justify-center w-5 h-5 rounded-full bg-indigo-50 text-indigo-600">
@@ -72,7 +72,7 @@ const Card: React.FC<CardProps> = ({
       </div>
 
       {/* Card Footer / Action Button */}
-      <div className="p-6 bg-[#f1f1ee] border-t border-slate-100/60 flex items-center">
+      <div className="p-6 bg-[#dedad3] flex items-center">
         <button
           onClick={onButtonClick}
           className="flex w-full justify-center items-center gap-2 px-5 py-2.5 bg-[#EDEAED] hover:bg-[#D8D4D8] border border-slate-200 hover:border-slate-300 rounded-md text-base  font-semibold text-slate-800 transition-colors duration-200 shadow-sm hover:shadow-md"

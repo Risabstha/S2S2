@@ -251,9 +251,8 @@ export default function AmateurRadio() {
             // </div>
             <div
               key={doc.id}
-              className="p-8 sm:p-10 border-black/20 lg:odd:border-r hover:bg-black/[0.025] even:bg-black/3  lg:even:bg-transparent
-                          lg:[&:nth-last-child(n+3)]:border-b 
-                        "
+              className="p-8 sm:p-10 border-black/20 lg:odd:border-r hover:bg-black/[0.025]
+           lg:[&:nth-last-child(n+3)]:border-b"
             >
               {/* draw border-b for every card except the last two */}
               {/* Icon */}

@@ -3,7 +3,7 @@ import kriti from "../../assets/client/Team/kriti.webp";
 import subrat from "../../assets/client/Team/Subrat.webp";
 import debaki from "../../assets/client/Team/debaki.avif";
 import senish from "../../assets/client/Team/senis.avif";
-import sujan from "../../assets/client/Team/sujan.avif";
+// import sujan from "../../assets/client/Team/sujan.avif";
 import arnav from "../../assets/client/Team/arnav.avif";
 import pragati from "../../assets/client/Team/pragati.avif";
 
@@ -32,13 +32,13 @@ const TEAM_MEMBERS: TeamMember[] = [
     role: "Satellite Research Fellow",
     bio: "Leads the Onboard Computer (OBC) subsystem, developing reliable flight software, command execution, and onboard data handling.",
   },
-  {
-    id: 4,
-    img: sujan,
-    name: "Sujan Sapkota",
-    role: "Satellite Research Fellow",
-    bio: "Leads the design and validation of CubeSat structure, ensuring structural integrity for successful mission operations",
-  },
+  // {
+  //   id: 4,
+  //   img: sujan,
+  //   name: "Sujan Sapkota",
+  //   role: "Satellite Research Fellow",
+  //   bio: "Leads the design and validation of CubeSat structure, ensuring structural integrity for successful mission operations",
+  // },
   {
     id: "5",
     name: "Debaki Shrestha",

@@ -102,7 +102,7 @@ function OpenSourceCard({ item }: CardProps) {
     <div
       className={`
         group w-full rounded-xl overflow-hidden border border-[#cccac5]
-        bg-[#EBE9E3]
+        bg-[#dedad3]
         transition-[box-shadow,transform] duration-300 ease-[cubic-bezier(0.22,0.61,0.36,1)]
         animate-[cardReveal_0.6s_ease_both]
         hover:-translate-y-1
@@ -128,14 +128,14 @@ function OpenSourceCard({ item }: CardProps) {
         <h2 className="font-['Syne'] text-[18px] md:text-[25px] font-bold tracking-tight mb-1.5 text-[#C18374]">
           {item.title}
         </h2>
-        <p className="text-md  leading-relaxed text-black/60 mb-4 line-clamp-3">
+        <p className="text-md  leading-relaxed text-black/85 mb-4 line-clamp-3">
           {item.description}
         </p>
 
         {/* ── Resources panel ── */}
         <div className="rounded-lg bg-[#D8D7D1] border border-black/[0.06] px-3 pt-2.5 pb-3">
           {/* label row */}
-          <div className="flex items-center gap-1.5 mb-2.5 text-[13px] font-bold uppercase tracking-widest  text-black/40 ">
+          <div className="flex items-center gap-1.5 mb-2.5 text-[13px] font-bold uppercase tracking-widest  text-black/80 ">
             <IconFolder />
             Resources
           </div>
